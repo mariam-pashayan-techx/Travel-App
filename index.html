@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Travel Agent App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <h1>🌍 Travel Agent App</h1>
+
+  <div class="container">
+    <!-- Search -->
+    <div class="search-section">
+      <input
+        type="text"
+        id="countryInput"
+        placeholder="Enter country name"
+      />
+      <button class="search-btn" id="searchBtn">Search</button>
+    </div>
+    <!-- Error messages -->
+    <div id="errorMessage" class="error"></div>
+
+    <!-- Country details -->
+    <div id="countryDetails"></div>
+
+    <!-- Liked countries -->
+    <div class="liked-section">
+      <h2>❤️ Liked Countries</h2>
+      <ul id="likedList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
