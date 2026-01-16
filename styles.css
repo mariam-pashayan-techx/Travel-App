@@ -1,0 +1,175 @@
+:root {
+  --bg-gradient-end: #f1f8f4;
+  --bg-gradient-start: #e6f4f9;
+  --border-color: #dbe7e4;
+  --danger-color: #d62828;
+  --earth-blue: #1b4965;
+  --earth-green: #2d6a4f;
+  --input-border: #62b6cb;
+  --like-green: #52b788;
+  --link-color: #1b4965;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --soft-bg: #edf6f9;
+  --text-dark: #344e41;
+  --white: #ffffff;
+}
+
+/* ---------- GLOBAL ---------- */
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}                                                     
+
+body {
+  background: linear-gradient(
+    180deg,
+    var(--bg-gradient-start),
+    var(--bg-gradient-end)
+  );
+  margin: 0;
+  padding: 40px 20px;
+}
+
+/* ---------- TITLE ---------- */
+
+h1 {
+  color: var(--earth-blue);
+  font-size: 42px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+
+.container {
+  background: var(--white);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px var(--shadow-color);
+  margin: auto;
+  max-width: 1000px;
+  padding: 40px;
+}
+
+/* ---------- SEARCH SECTION ---------- */
+
+.search-section {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 35px;
+}
+
+input {
+  border: 2px solid var(--input-border);
+  border-radius: 10px;
+  font-size: 18px;
+  outline: none;
+  padding: 16px;
+  width: 60%;
+}
+
+input:focus {
+  border-color: var(--earth-blue);
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 16px 22px;
+}
+
+/* ---------- BUTTONS ---------- */
+
+.search-btn {
+  background: var(--earth-blue);
+  color: var(--white);
+}
+
+.like-btn {
+  background: var(--like-green);
+  color: var(--white);
+  margin-top: 15px;
+}
+
+.remove-btn {
+  background: var(--danger-color);
+  border-radius: 6px;
+  color: var(--white);
+  font-size: 14px;
+  padding: 6px 12px;
+}
+
+/* ---------- COUNTRY CARD ---------- */
+
+.country-card {
+  background: #f8fffd;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  margin-bottom: 30px;
+  padding: 25px;
+}
+
+.country-card h2 {
+  color: var(--earth-green);
+  margin-top: 0;
+}
+
+.country-card img {
+  border-radius: 6px;
+  margin-bottom: 15px;
+  width: 180px;
+}
+
+.country-card p {
+  color: var(--text-dark);
+  margin: 6px 0;
+}
+
+/* ---------- ERROR ---------- */
+
+.error {
+  color: var(--danger-color);
+  font-size: 16px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ---------- LIKED COUNTRIES ---------- */
+
+.liked-section {
+  margin-top: 40px;
+}
+
+.liked-section h2 {
+  color: var(--earth-blue);
+  margin-bottom: 20px;
+}
+
+.liked-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.liked-section li {
+  align-items: center;
+  background: var(--soft-bg);
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding: 14px 16px;
+}
+
+/* ---------- LINKS ---------- */
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
